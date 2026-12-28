@@ -102,7 +102,7 @@ private const val PROJECT_URL = "https://github.com/GraceThings/bubble-notice-an
 private const val ISSUES_URL = "https://github.com/GraceThings/bubble-notice-android/issues"
 private const val LICENSE_URL = "https://github.com/GraceThings/bubble-notice-android/blob/master/LICENSE.txt"
 private const val PRIVACY_URL = "https://github.com/GraceThings/bubble-notice-android/blob/master/SECURITY.md"
-private const val TRANSLATION_URL = "https://github.com/GraceThings/bubble-notice-android/issues/5"
+private const val TRANSLATION_URL = "https://crowdin.com/project/bubble-notice-android"
 
 @Composable
 fun AboutScreen(

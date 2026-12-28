@@ -79,7 +79,7 @@
     <string name="setting_experimental_collapse_desc">This may cause System UI display issues</string>
 
     <string name="about_request_translations">Request Translations</string>
-    <string name="about_subtitle_request_translations">Help translate the app to your language on GitHub</string>
+    <string name="about_subtitle_request_translations">Help translate the app to your language on Crowdin</string>
 
     <string name="selector_channels_empty">No channels found yet. Wait for a notification to arrive to configure its category.</string>
     <string name="tab_home">Home</string>

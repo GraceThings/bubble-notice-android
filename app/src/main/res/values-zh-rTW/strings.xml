@@ -79,7 +79,7 @@
     <string name="setting_experimental_collapse_desc">此功能可能會引起 System UI 顯示問題</string>
 
     <string name="about_request_translations">請求添加翻譯</string>
-    <string name="about_subtitle_request_translations">在 GitHub 提交 Issue 幫助我們翻譯應用</string>
+    <string name="about_subtitle_request_translations">在 Crowdin 幫助我們翻譯應用</string>
 
     <string name="selector_channels_empty">暫未發現通知類別，請在收到該應用的新通知後再來配置。</string>
     <string name="tab_home">首頁</string>

@@ -63,6 +63,10 @@ A lightweight bubble notice tool, providing more intuitive notifications for the
 
 > After setting up BubbleNotice, when new notifications come, tap the bubble notification or the unread message card in the console to jump directly to the specific chat!
 
+## Translating
+
+Want to translate Bubble Notice into your language? Visit the [Crowdin project](https://crowdin.com/project/bubble-notice-android).
+
 ## Bugs report
 
 Open an [issue](https://github.com/GraceThings/bubble-notice-android/issues).
