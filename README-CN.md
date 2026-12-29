@@ -63,6 +63,10 @@
 
 > 设置好 BubbleNotice 后, 当有新通知到达时, 点击气泡弹出的通知或控制台内的未读消息卡片, 即可一键直达应用内对应的聊天界面!
 
+## 翻译
+
+想要将 Bubble Notice 翻译成你的语言？请访问 [Crowdin 项目](https://crowdin.com/project/bubble-notice-android)。
+
 ## Bug 反馈
 
 提交一个 [issue](https://github.com/GraceThings/bubble-notice-android/issues).
